@@ -1,0 +1,41 @@
+teste us001 post: http://localhost:3001/marinheiros
+
+{
+   24,
+   "nome": "Gonçalo Marques Azevedo",
+   "classificacao": 10,
+   "idade": 28
+}
+
+teste us002 get: http://localhost:3001/marinheiros
+
+teste us003 get: http://localhost:3001/marinheiros/filtro?classificacao=5
+
+teste us004 get: http://localhost:3001/marinheiros/23
+
+teste us005 update: http://localhost:3001/marinheiros/1
+
+teste us006 delete: http://localhost:3001/marinheiros/23
+
+teste us007 post: http://localhost:3001/barcos
+
+{
+   "ID_BARCO": 1, 
+   "NOME": "Titanic",
+   "COR": "Preto"
+}
+
+teste us008 get: http://localhost:3001/barcos
+
+teste us010 post: http://localhost:3001/reservas
+
+{
+   "id_marinheiro": 24,
+   "id_barco": 2,
+   "data_reserva": "2026-01-01"
+}
+
+teste us011 get: http://localhost:3001/reservas/24
+
+teste us012 delete: http://localhost:3001/reservas/3
+
